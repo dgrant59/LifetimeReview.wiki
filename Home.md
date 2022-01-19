@@ -1,1 +1,1 @@
-![](https://github.com/dgrant59/LifetimeReview/blob/main/LifetimeReview.png)Welcome to the LifetimeReview wiki!
+Here is the final infographic. This was made via the free photo editing software GIMP. ![](https://github.com/dgrant59/LifetimeReview/blob/main/LifetimeReview.png)
